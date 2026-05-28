@@ -1,3 +1,4 @@
 #!/bin/bash
 #
-echo "my name is kiran" 
+echo "my name is kiran"
+echo "devops"
